@@ -1,5 +1,5 @@
-### Hello and thanks for checking out my honors project!### 
-# if you would like to try the game for yourself follow these steps:# 
+# Hello and thanks for checking out my honors project! # 
+### if you would like to try the game for yourself follow these steps:### 
 1. open another tab under the **<> code ** section of this repository
 2. select the green button that says Clone or download
 3. at the bottom right corner of that button there is a download zip button.. you will want to do this to download the game files
